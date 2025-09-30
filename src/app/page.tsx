@@ -142,7 +142,7 @@ export default function Home() {
                     <div className={styles.downloadCard}>
                         <div className={styles.fileIcon}>
                             <img
-                                src="https://sdmntpraustraliaeast.oaiusercontent.com/files/00000000-b540-61fa-b4f9-25c75eea2c39/raw?se=2025-09-30T03%3A17%3A26Z&sp=r&sv=2024-08-04&sr=b&scid=cca5da26-e12d-5bd6-8057-63db7c8bfdb7&skoid=8cb40e9f-389f-4cf6-afaa-e5bd4c7fd98c&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-09-29T23%3A23%3A48Z&ske=2025-09-30T23%3A23%3A48Z&sks=b&skv=2024-08-04&sig=PiEeL0j42PTX4gFr6kdDelYbLDoOdU1w8A0lhNkvTgc%3D"
+                                src="https://media.discordapp.net/attachments/1132999306421469268/1422421866186014831/raw.png?ex=68dc9d18&is=68db4b98&hm=b3f26c6b968bd4f48240429a7de4bc90e572d3a7cb0e1f6d4140b8f3e8782a61&=&format=webp&quality=lossless&width=1906&height=1906"
                                 alt="PDF Icon"
                                 className={styles.iconImage}
                             />
@@ -161,7 +161,7 @@ export default function Home() {
                     <div className={styles.downloadCard}>
                         <div className={styles.fileIcon}>
                             <img
-                                src="https://sdmntpraustraliaeast.oaiusercontent.com/files/00000000-71e8-61fa-b644-3f3a15fcdc00/raw?se=2025-09-30T03%3A11%3A48Z&sp=r&sv=2024-08-04&sr=b&scid=aff43a15-3174-54d0-9445-81bc95b3c8ad&skoid=8cb40e9f-389f-4cf6-afaa-e5bd4c7fd98c&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-09-29T23%3A23%3A52Z&ske=2025-09-30T23%3A23%3A52Z&sks=b&skv=2024-08-04&sig=IJ/jKNF/zIrxF4kCiVXJhFCUuGo1y2UntRH4EH6QyMg%3D"
+                                src="https://media.discordapp.net/attachments/1132999306421469268/1422421865258946560/raw.png?ex=68dc9d17&is=68db4b97&hm=bd27088c6a9f0981f9710b0828512e41108378034df14daeb78c1c475c8ac201&=&format=webp&quality=lossless&width=1270&height=1906"
                                 alt="PPT Icon"
                                 className={styles.iconImage}
                             />
